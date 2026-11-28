@@ -1,6 +1,10 @@
 # World news in one image — Friday 27 November 2026
 
-A working entry for make.fun's `news-image-20261127` bounty ($100, top 50 share it).
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Tozichan/makefun-news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Tozichan/makefun-news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
+A working entry for make.fun's [`news-image-20261127` bounty](https://make.fun/bounty/news-image-20261127) ($100, top 50 share it).
 
 The entry is a program, `main.ts` (Node 22, standard library only), that
 copies the front page `entry.png` beside it to `/output/entry.png`. It
@@ -36,4 +40,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Competition
 
-https://make.fun/bounty/news-image-20261127
+[news-image-20261127 bounty on make.fun](https://make.fun/bounty/news-image-20261127)
