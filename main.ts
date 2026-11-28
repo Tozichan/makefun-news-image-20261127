@@ -33,6 +33,17 @@ if (bytes.length > 1024 * 1024) {
   console.error(`entry.png is ${bytes.length} bytes, over the 1 MiB gate`);
   process.exit(1);
 }
+// A PNG also has to be at most 1024x1024: read its size straight from the
+// IHDR chunk (bytes 16-23) so a too-big picture fails here, not at grading.
+if (bytes.subarray(0, 8).equals(pngMagic)) {
+  const width = bytes.readUInt32BE(16);
+  const height = bytes.readUInt32BE(20);
+  if (width > 1024 || height > 1024) {
+    console.error(`entry.png is ${width}x${height}, over the 1024x1024 gate`);
+    process.exit(1);
+  }
+  console.log(`entry.png is ${width}x${height}, ${bytes.length} bytes`);
+}
 copyFileSync(source, target);
 const written = statSync(target).size;
 if (written !== bytes.length) {
